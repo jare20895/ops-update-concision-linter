@@ -1,0 +1,23 @@
+{
+  "issue_count": 0,
+  "issues": [],
+  "score": 100,
+  "section_count": 4,
+  "sections": {
+    "blockers": [
+      "None"
+    ],
+    "decisions needed": [
+      "By: Tuesday 15:00; Options: extend freeze/continue plan; Recommend: continue plan."
+    ],
+    "next steps": [
+      "Owner: Priya; Due: Tuesday 12:00; Action: publish rehearsal checklist.",
+      "Owner: Marcus; Due: Tuesday 16:00; Action: confirm rollback contacts."
+    ],
+    "summary": [
+      "Data migration remains on track; validation pass two finished and cutover rehearsal starts Tuesday."
+    ]
+  },
+  "valid": true,
+  "word_count": 53
+}

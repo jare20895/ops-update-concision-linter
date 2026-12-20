@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: ops-update-concision-linter
+abstract: "Lints status updates for crisp summary, blockers, decisions needed, and next steps."
+authors:
+  - name: "Justin Are"
+license: MIT
+repository-code: https://github.com/jare20895/ops-update-concision-linter
