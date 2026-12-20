@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ops-update-concision-linter"
+version = "0.1.0"
+description = "Local CLI that lints operational status updates for concise summaries, blockers, decisions, and next steps."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "The Weekly Public Repo" }]
+license = { text = "MIT" }
+keywords = ["operations", "status-update", "linter", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+
+[project.scripts]
+ops-update-lint = "ops_update_concision_linter.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
